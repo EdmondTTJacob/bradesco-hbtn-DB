@@ -10,7 +10,7 @@ public class MongoDBConnection {
 
 
     // Variáveis de configuração
-    private static final String USERNAME = "wellingtonfreire";
+    private static final String USERNAME = "edmondjacob";
     private static final String PASSWORD = "7Y5IuoRYC9LGNJjo";
     private static final String CLUSTER_URL = "cluster0.ukwo8vu.mongodb.net"; // Substitua pelo seu cluster se for diferente
     private static final String DATABASE_NAME = "Cluster0"; // Substitua pelo nome do seu banco de dados
